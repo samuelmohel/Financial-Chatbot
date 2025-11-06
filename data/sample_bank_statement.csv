@@ -1,0 +1,13 @@
+date,description,amount,currency,category
+2025-09-01,Salary,2500,USD,Income
+2025-09-02,Coffee Shop,-4.5,USD,Food & Drink
+2025-09-03,Supermarket,-62.3,USD,Groceries
+2025-09-04,Electricity Bill,-45,USD,Utilities
+2025-09-07,Internet Subscription,-30,USD,Utilities
+2025-09-10,Restaurant,-28.9,USD,Food & Drink
+2025-09-15,Public Transport,-12,USD,Transport
+2025-09-22,Streaming Service,-9.99,USD,Subscriptions
+2025-09-25,Rent,-900,USD,Housing
+2025-09-27,Pharmacy,-15.2,USD,Health
+2025-09-28,Supermarket,-54.1,USD,Groceries
+2025-09-30,Gym Membership,-35,USD,Health
